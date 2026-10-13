@@ -2,151 +2,243 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Projects – Megan Tran</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Megan Tran</title>
+  <meta name="description" content="Megan Tran is a mechanical engineering student at Harvey Mudd College who works on medical devices and likes building things.">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="topbar">
-    <div class="logo"><a href="/">megan.dev</a></div>
-    <nav class="topnav">
+    <div class="logo"><a href="index.html">megan.dev</a></div>
+    <nav class="topnav" aria-label="Main">
       <a href="about.html">About</a>
       <a href="projects.html">Projects</a>
-      <a href="food.html">Recipes</a>
-      <a href="trinkets.html">Collectibles</a>
-      <a href="notes.html">Notes</a>
+      <a href="resume.html">Resume</a>
     </nav>
+    <div class="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <main class="layout">
-    <div class="content">
-      <h1>Projects</h1>
-      <p>A showcase of things I've built, broken, and learned from. Click on the OpenIVIS, E80, and E4 images to learn more about my professional engineering experience!</p>
+    <div class="content wide">
+      <header class="page-header reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Projects</h1>
+        <p>Things I've built, broken, and learned from. Some are for class or work and some are just for fun.</p>
+      </header>
 
-      <div class="projects-grid">
-        <a href="projects/openivis.html" class="project-card">
-          <h2>OpenIVIS Research</h2>
-          <p>Explored biomedical optics applications in imaging and consumer-grade hardware.</p>
-          <img src="images/openivis.jpeg" alt="OpenIVIS Research">
-        </a>
-
-         <a href="projects/e80robot.html" class="project-card">
-          <h2>E80 Autonomous Underwater Vehicle</h2>
-          <p>Built a fully autonomous underwater robot capable of sensing temperature, pH, depth, and solar light intensity.</p>
-          <img src="images/e80robot.jpg" alt="e80bot">
-        </a>
-
-        <a href="projects/e4-logger.html" class="project-card">
-          <h2>E4 Project Logger/Sensor Enclosure</h2>
-          <p>A protective shell for a pressure sensor and data logger, CAD-designed and 3D printed.</p>
-          <img src="images/loggercard.png" alt="E4 Project Logger/Sensor Enclosure">
-        </a>
-
-        <a href="projects/hackathon.html" class="project-card">
-          <h2>Medtronic Hackathon 2nd Place, Cardiovascular</h2>
-          <p>Won 2nd place at the Medtronic Hackathon with Arteria.</p>
-          <img src="images/hackathon1.jpg" alt="Medtronic Hackathon — team on stage">
-        </a>
-
-        <a href="projects/catan.html" class="project-card">
-          <h2>Custom Catan Board Game</h2>
-          <p>A custom Catan board game set made with laser cutter, 3D printer, and lots of Adobe Illustrator.</p>
-          <img src="images/catan.png" alt="catan">
-          <img src="images/insidebox.png" alt="catan">
-
-        </a>
-
-        <a href="projects/cutting-board.html" class="project-card">
-          <h2>Cutting Board</h2>
-          <p>A custom wooden cutting board made from walnut that I use to cook almost daily.</p>
-          <img src="images/cuttingboardfinished.jpeg" alt="Cutting Board">
-        </a>
-
-        <a href="projects/cutting-board.html" class="project-card">
-          <h2>Cutting Board with Knife Holder</h2>
-          <p>A custom wooden cutting board I made for my mom for Mother's Day with a built-in knife holder.</p>
-          <img src="images/cuttingboard0.jpg" alt="Cutting Board">
-        </a>
-
-        <a href="projects/spotify-sign.html" class="project-card">
-          <h2>Wooden Spotify Sign</h2>
-          <p>A personalized Wooden Spotify code sign using 5+ woodshop machines.</p>
-          <img src="images/spotify sign.png" alt="Wooden Spotify Sign">
-        </a>
-
-        <a href="projects/skateboard.html" class="project-card">
-          <h2>Skateboard</h2>
-          <p>Designed and shaped a custom skateboard deck from scratch.</p>
-          <img src="images/skateboard.png" alt="Skateboard">
-        </a>
-
-        <a href="projects/hammer.html" class="project-card">
-          <h2>Hammer</h2>
-          <p>A handmade hammer designed and built in Harvey Mudd’s E4 machining course.</p>
-          <img src="images/hammer.png" alt="Hammer">
-        </a>
-
-        <a href="projects/pen.html" class="project-card">
-          <h2>Pen</h2>
-          <p>My first woodshop creation.</p>
-          <img src="images/pen.png" alt="Pen">
-        </a>
+      <div class="filter-bar reveal" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="engineering">Engineering</button>
+        <button class="filter-btn" data-filter="making">Making</button>
+        <button class="filter-btn" data-filter="art">Art &amp; Design</button>
       </div>
-    </div>
 
-    <div class="content">
-      <h1>Art</h1>
-      <p>Some fun design work and creations I've made along the way.</p>
-
-      <div class="projects-grid">
-        <a href="mudd-merch.html" class="project-card">
-          <h2>Mudd Merch</h2>
-          <p>Custom merchandise designed for Harvey Mudd students.</p>
-          <img src="images/muddmerch.png" alt="Mudd Merch">
+      <div class="post-list">
+      <article class="post reveal" data-cats="engineering">
+        <a href="projects/curvafix.html" class="post-media contain" tabindex="-1" aria-hidden="true">
+          <img src="images/curvafix-rigid.png" alt="" loading="lazy">
         </a>
-
-        <a href="cornhole.html" class="project-card">
-          <h2>Cornhole Board</h2>
-          <p>Custom tic-tac-toe cornhole board made for Machine Shop Proctor bonding.</p>
-          <img src="images/cornhole.jpg" alt="cornhole">
+        <div class="post-body">
+          <div class="post-meta">2026 - 2027 · Engineering Clinic</div>
+          <h2><a href="projects/curvafix.html">CurvaFix Pubic Symphysis Connector</a><span class="badge-new">NEW</span></h2>
+          <div class="tags"><span class="tag">Medical Device</span><span class="tag">Orthopedics</span><span class="tag">Test Design</span></div>
+          <p>My clinic team is designing a connector that links two CurvaFix implants across the front of the pelvis. We&#x27;re trying both flexible and rigid versions and building a rig to fatigue test them in foam bone.</p>
+          <a href="projects/curvafix.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="engineering">
+        <a href="projects/openivis.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/openivis.jpeg" alt="" loading="lazy">
         </a>
-
-        <a href="projects/tote-bag.html" class="project-card">
-          <h2>Tote Bag</h2>
-          <p>Hand-embroidered designs on my tote bag.</p>
-          <img src="images/tote.png" alt="Tote Bag">
-          <img src="images/veg.png" alt="Tote Bag">
-
+        <div class="post-body">
+          <div class="post-meta">2025 - 2026 · Research</div>
+          <h2><a href="projects/openivis.html">OpenIVIS Research</a></h2>
+          <div class="tags"><span class="tag">Biophotonics</span><span class="tag">Raspberry Pi</span><span class="tag">Imaging</span></div>
+          <p>Research in the HMC Biophotonics Lab building a low-cost in vivo imaging system out of a Raspberry Pi and other off-the-shelf parts.</p>
+          <a href="projects/openivis.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="engineering">
+        <a href="projects/hackathon.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/hackathon1.jpg" alt="" loading="lazy">
         </a>
-
-        <a href="projects/spotify-magnets.html" class="project-card">
-          <h2>Spotify Magnets</h2>
-          <p>Magnets featuring personalized Spotify codes and album art.</p>
-          <img src="images/magnets.jpeg" alt="Spotify Magnets">
+        <div class="post-body">
+          <div class="post-meta">Jul 2026 · Hackathon</div>
+          <h2><a href="projects/hackathon.html">Medtronic Hackathon: 2nd Place, Cardiovascular</a></h2>
+          <div class="tags"><span class="tag">Digital Health</span><span class="tag">Team Flow State</span></div>
+          <p>We took 2nd with Arteria, an idea for helping heart patients actually understand the data in Medtronic&#x27;s MyCareLink app.</p>
+          <a href="projects/hackathon.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="engineering">
+        <a href="projects/e80robot.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/e80robot.jpg" alt="" loading="lazy">
         </a>
+        <div class="post-body">
+          <div class="post-meta">Coursework · E80</div>
+          <h2><a href="projects/e80robot.html">E80 Autonomous Underwater Vehicle</a></h2>
+          <div class="tags"><span class="tag">Robotics</span><span class="tag">Sensors</span><span class="tag">Arduino</span></div>
+          <p>An underwater robot that dives on its own and records temperature, pH, depth, and light as it goes.</p>
+          <a href="projects/e80robot.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="engineering">
+        <a href="projects/e4-logger.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/loggercard.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Coursework · E4</div>
+          <h2><a href="projects/e4-logger.html">E4 Project Logger / Sensor Enclosure</a></h2>
+          <div class="tags"><span class="tag">CAD</span><span class="tag">3D Printing</span></div>
+          <p>Weatherproof cases I designed in CAD and 3D printed for a professor&#x27;s plant sensor and data logger.</p>
+          <a href="projects/e4-logger.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/catan.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/catan.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Personal</div>
+          <h2><a href="projects/catan.html">Custom Catan Board Game</a></h2>
+          <div class="tags"><span class="tag">Laser Cutting</span><span class="tag">3D Printing</span><span class="tag">Illustrator</span></div>
+          <p>My own Catan set, made on the laser cutter and 3D printer after a lot of hours in Illustrator.</p>
+          <a href="projects/catan.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/hammer.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/hammer.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Coursework · E4 Machining</div>
+          <h2><a href="projects/hammer.html">Hammer</a></h2>
+          <div class="tags"><span class="tag">Machining</span><span class="tag">Lathe</span><span class="tag">Mill</span></div>
+          <p>The hammer every Mudd engineer makes in E4. My first time on the mill and lathe.</p>
+          <a href="projects/hammer.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/cutting-board.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/cuttingboardfinished.jpeg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/cutting-board.html">Walnut Cutting Board</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span></div>
+          <p>A walnut cutting board I made for myself and use almost every day.</p>
+          <a href="projects/cutting-board.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/cutting-board-knife.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/cuttingboard0.jpg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/cutting-board-knife.html">Cutting Board with Knife Holder</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span><span class="tag">Gift</span></div>
+          <p>A Mother&#x27;s Day gift for my mom, with a slot built in to hold her knife.</p>
+          <a href="projects/cutting-board-knife.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/spotify-sign.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/spotify%20sign.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/spotify-sign.html">Wooden Spotify Sign</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span><span class="tag">Personalized</span></div>
+          <p>A wooden sign with a Spotify code that actually scans. It took more than five machines to make.</p>
+          <a href="projects/spotify-sign.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/skateboard.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/skateboard.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/skateboard.html">Skateboard</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span><span class="tag">Design</span></div>
+          <p>A skateboard deck I designed and shaped by hand.</p>
+          <a href="projects/skateboard.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/pen.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/pen.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/pen.html">Pen</a></h2>
+          <div class="tags"><span class="tag">Lathe</span><span class="tag">Woodworking</span></div>
+          <p>The very first thing I made in a woodshop.</p>
+          <a href="projects/pen.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="art">
+        <a href="projects/mudd-merch.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/muddmerch.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Design</div>
+          <h2><a href="projects/mudd-merch.html">Mudd Merch</a></h2>
+          <div class="tags"><span class="tag">Graphic Design</span></div>
+          <p>Merch I designed for Mudd students.</p>
+          <a href="projects/mudd-merch.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="art making">
+        <a href="projects/cornhole.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/cornhole.jpg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Machine Shop</div>
+          <h2><a href="projects/cornhole.html">Tic-Tac-Toe Cornhole Board</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span><span class="tag">Painting</span></div>
+          <p>Cornhole meets tic-tac-toe. We made it as a Machine Shop Proctor bonding project.</p>
+          <a href="projects/cornhole.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="art">
+        <a href="projects/tote-bag.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/tote.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Embroidery</div>
+          <h2><a href="projects/tote-bag.html">Tote Bag</a></h2>
+          <div class="tags"><span class="tag">Embroidery</span></div>
+          <p>My everyday tote, covered in designs I stitched by hand.</p>
+          <a href="projects/tote-bag.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="art">
+        <a href="projects/spotify-magnets.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/magnets.jpeg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Design</div>
+          <h2><a href="projects/spotify-magnets.html">Spotify Magnets</a></h2>
+          <div class="tags"><span class="tag">Graphic Design</span></div>
+          <p>Fridge magnets with album art and a Spotify code you can scan.</p>
+          <a href="projects/spotify-magnets.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
       </div>
     </div>
   </main>
-</body>
 
-<footer>
-  <div class="footer-buttons">
-    <a href="https://www.linkedin.com/in/megantran2028" target="_blank" class="footer-btn" aria-label="LinkedIn">
-      <svg viewBox="0 0 24 24" class="icon"><path d="M4.98 3.5c0 1.38-1.11 2.5-2.48 2.5S0 4.88 0 3.5 1.11 1 2.5 1 4.98 2.12 4.98 3.5zM.5 24V7h4.96v17H.5zm7.5-17h4.75v2.4h.07c.66-1.2 2.29-2.46 4.73-2.46C22.46 7 24 9.19 24 13.16V24h-4.97v-9.7c0-2.31-.82-3.89-2.88-3.89-1.57 0-2.51 1.05-2.92 2.07-.15.36-.19.86-.19 1.37V24H8V7z"/></svg>
-      LinkedIn
-    </a>
-
-    <a href="https://github.com/megantran28" target="_blank" class="footer-btn" aria-label="GitHub">
-      <svg viewBox="0 0 24 24" class="icon"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.263.82-.582v-2.1c-3.338.726-4.033-1.415-4.033-1.415-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.082-.729.082-.729 1.205.084 1.84 1.238 1.84 1.238 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.933 0-1.31.47-2.38 1.237-3.22-.124-.302-.536-1.52.118-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 3-.404c1.02.005 2.05.138 3 .404 2.29-1.552 3.295-1.23 3.295-1.23.656 1.656.244 2.874.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.63-5.48 5.92.43.37.823 1.102.823 2.222v3.293c0 .322.216.698.825.58C20.565 21.796 24 17.298 24 12c0-6.627-5.373-12-12-12z"/></svg>
-      GitHub
-    </a>
-
-    <a href="https://open.spotify.com/user/31qxw7gitkesyri5ts725fdthmby?si=cc602ccfe85849f5" target="_blank" class="footer-btn" aria-label="Spotify">
-      <svg viewBox="0 0 24 24" class="icon"><path d="M12 0C5.373 0 0 5.372 0 12c0 6.626 5.373 12 12 12 6.626 0 12-5.374 12-12 0-6.628-5.374-12-12-12zm5.508 17.508c-.198.33-.618.434-.947.236-2.597-1.584-5.87-1.938-9.74-1.055-.383.09-.766-.147-.86-.533-.09-.386.147-.768.534-.86 4.28-1.02 7.954-.61 10.89 1.248.328.197.43.618.23.964zm1.348-3.104c-.248.406-.777.538-1.18.29-2.982-1.82-7.54-2.355-11.06-1.28-.457.14-.945-.113-1.085-.573-.14-.457.113-.945.573-1.084 4.056-1.245 9.063-.64 12.52 1.44.404.25.536.776.29 1.207zm.127-3.287c-3.45-2.07-9.152-2.26-12.49-1.22-.55.166-1.135-.13-1.3-.678-.168-.548.13-1.134.678-1.3 3.885-1.19 10.26-.965 14.177 1.408.5.3.66.95.36 1.446-.297.495-.95.66-1.425.344z"/></svg>
-      Spotify
-    </a>
-
-  </div>
-</footer>
+  <footer>
+    <div class="footer-buttons">
+      <a href="https://www.linkedin.com/in/megantran2028" target="_blank" rel="noopener" class="footer-btn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4.98 3.5c0 1.38-1.11 2.5-2.48 2.5S0 4.88 0 3.5 1.11 1 2.5 1 4.98 2.12 4.98 3.5zM.5 24V7h4.96v17H.5zm7.5-17h4.75v2.4h.07c.66-1.2 2.29-2.46 4.73-2.46C22.46 7 24 9.19 24 13.16V24h-4.97v-9.7c0-2.31-.82-3.890-2.88-3.89-1.57 0-2.51 1.05-2.92 2.07-.15.36-.19.86-.19 1.37V24H8V7z"/></svg> LinkedIn</a>
+      <a href="https://github.com/megantran28" target="_blank" rel="noopener" class="footer-btn" aria-label="GitHub"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.263.82-.582v-2.1c-3.338.726-4.033-1.415-4.033-1.415-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.082-.729.082-.729 1.205.084 1.84 1.238 1.84 1.238 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.933 0-1.31.47-2.38 1.237-3.22-.124-.302-.536-1.52.118-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 3-.404c1.020.005 2.050.138 3 .404 2.290-1.552 3.295-1.230 3.295-1.230.656 1.656.244 2.874.12 3.176.77.84 1.235 1.910 1.235 3.220 0 4.610-2.807 5.630-5.480 5.920.43.37.823 1.102.823 2.222v3.293c0 .322.216.698.825.58C20.565 21.796 24 17.298 24 12c0-6.627-5.373-12-12-12z"/></svg> GitHub</a>
+      <a href="https://open.spotify.com/user/31qxw7gitkesyri5ts725fdthmby?si=cc602ccfe85849f5" target="_blank" rel="noopener" class="footer-btn" aria-label="Spotify"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 0C5.373 0 0 5.372 0 12c0 6.626 5.373 12 12 12 6.626 0 12-5.374 12-12 0-6.628-5.374-12-12-12zm5.508 17.508c-.198.33-.618.434-.947.236-2.597-1.584-5.87-1.938-9.74-1.055-.383.09-.766-.147-.86-.533-.09-.386.147-.768.534-.86 4.28-1.02 7.954-.61 10.89 1.248.328.197.43.618.23.964zm1.348-3.104c-.248.406-.777.538-1.18.29-2.982-1.82-7.54-2.355-11.06-1.28-.457.14-.945-.113-1.085-.573-.14-.457.113-.945.573-1.084 4.056-1.245 9.063-.64 12.52 1.44.404.25.536.776.29 1.207zm.127-3.287c-3.45-2.07-9.152-2.26-12.49-1.22-.55.166-1.135-.13-1.3-.678-.168-.548.13-1.134.678-1.3 3.885-1.19 10.26-.965 14.177 1.408.5.3.66.95.36 1.446-.297.495-.95.66-1.425.344z"/></svg> Spotify</a>
+    </div>
+    <p class="copyright">© 2026 Megan Tran</p>
+  </footer>
 </body>
 </html>
-

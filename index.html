@@ -1,92 +1,200 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Megan Tran</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Megan Tran is a mechanical engineering student at Harvey Mudd College who works on medical devices and likes building things.">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
 </head>
-
 <body>
   <header class="topbar">
-    <div class="logo"><a href="/">megan.dev</a></div>
-    <nav class="topnav">
+    <div class="logo"><a href="index.html">megan.dev</a></div>
+    <nav class="topnav" aria-label="Main">
       <a href="about.html">About</a>
       <a href="projects.html">Projects</a>
-      <a href="food.html">Recipes</a>
-      <a href="trinkets.html">Collectibles</a>
-      <a href="notes.html">Notes</a>
+      <a href="resume.html">Resume</a>
     </nav>
+    <div class="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <main class="layout">
-    <div class="content">
+    <div class="content wide">
 
       <section class="hero">
-        <p class="eyebrow">Engineering • Design • Storytelling</p>
-
-        <h1>Hey, I'm Megan!</h1>
-
-        <p class="hero-text">
-          I’m a junior at Harvey Mudd College studying engineering and media studies.
-          I’m interested in building thoughtful, accessible technology, especially at the intersection
-          of medical devices, open-source tools, and hands-on design.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="projects.html" class="btn">View Projects</a>
-          <a href="about.html" class="btn secondary">More About Me</a>
+        <div class="reveal">
+          <p class="eyebrow">Engineering • Design • Storytelling</p>
+          <h1>Hey, I'm Megan<span class="wave">!</span></h1>
+          <p class="hero-text">
+            I’m a junior at Harvey Mudd studying engineering and media studies. I like building
+            things that help people, especially medical devices, and I spend a lot of my free time
+            in the machine shop and woodshop.
+          </p>
+          <div class="hero-buttons">
+            <a href="projects.html" class="btn">View Projects</a>
+            <a href="resume.html" class="btn secondary">See My Resume</a>
+          </div>
+          <div class="stat-row">
+            <div class="stat"><strong>Mechanical Eng.</strong><span>Harvey Mudd, Class of 2028</span></div>
+            <div class="stat"><strong>Medical Devices</strong><span>CurvaFix · Medtronic</span></div>
+            <div class="stat"><strong>SWE President</strong><span>HMC Chapter</span></div>
+          </div>
         </div>
       </section>
 
-      <section class="home-section">
-        <h2>What I’m working on</h2>
-
-        <div class="card-grid">
-          <a href="projects.html" class="home-card">
-            <h3>Engineering Projects</h3>
-            <p>
-              Sensor systems, underwater vehicles, enclosures, electronics, and other hands-on design projects.
-            </p>
-          </a>
-
-           <a href="food.html" class="home-card">
-            <h3>Recipes</h3>
-            <p>
-              Cooking and baking experiments, because making things does not stop at engineering.
-            </p>
-          </a>
-
-          <a href="notes.html" class="home-card">
-            <h3>Notes</h3>
-            <p>
-              A small collection of things I’m learning, thinking about, or saving for later.
-            </p>
-          </a>
-
-         
+      <h2 class="section-title reveal">Experience</h2>
+      <div class="marquee reveal">
+        <div class="marquee-track">
+          <div class="xp-card">
+            <div class="org">CurvaFix</div>
+            <h3>R&amp;D Mechanical Engineer</h3>
+            <p>Prototyping connectors for a pelvic fracture implant and building a rig to fatigue test them.</p>
+            <div class="date">Aug 2026 - Present</div>
+          </div>
+          <div class="xp-card">
+            <div class="org">Medtronic</div>
+            <h3>Design Quality Engineering Intern</h3>
+            <p>Updated risk analyses for surgical devices and dug through five years of complaint data.</p>
+            <div class="date">Jun 2026 - Aug 2026</div>
+          </div>
+          <div class="xp-card">
+            <div class="org">HMC Biophotonics Lab</div>
+            <h3>Imaging &amp; Biophotonics Research Intern</h3>
+            <p>Built in vivo imaging systems for over 99% less than commercial ones.</p>
+            <div class="date">Jan 2025 - Jan 2026</div>
+          </div>
+          <div class="xp-card">
+            <div class="org">Society of Women Engineers</div>
+            <h3>HMC Chapter President</h3>
+            <p>Running our chapter and bringing in engineers from industry to meet our 80+ members.</p>
+            <div class="date">May 2025 - Present</div>
+          </div>
+          <div class="xp-card">
+            <div class="org">Harvey Mudd College</div>
+            <h3>Machine Shop Proctor</h3>
+            <p>Helping students use the lathes, mills, and CNC machines safely.</p>
+            <div class="date">May 2025 - Present</div>
+          </div>
+          <div class="xp-card">
+            <div class="org">Harvey Mudd Makerspace</div>
+            <h3>Head Logistics Steward</h3>
+            <p>Managing 40+ student staff and helping people with welding, 3D printing, and sewing.</p>
+            <div class="date">May 2025 - Present</div>
+          </div>
+          <div class="xp-card">
+            <div class="org">Kumon Learning Center</div>
+            <h3>English &amp; Math Tutor</h3>
+            <p>Tutored 70+ kids in everything from grammar to calculus.</p>
+            <div class="date">Jun 2023 - Aug 2024</div>
+          </div>
+          <div class="xp-card" aria-hidden="true">
+            <div class="org">CurvaFix</div>
+            <h3>R&amp;D Mechanical Engineer</h3>
+            <p>Prototyping connectors for a pelvic fracture implant and building a rig to fatigue test them.</p>
+            <div class="date">Aug 2026 - Present</div>
+          </div>
+          <div class="xp-card" aria-hidden="true">
+            <div class="org">Medtronic</div>
+            <h3>Design Quality Engineering Intern</h3>
+            <p>Updated risk analyses for surgical devices and dug through five years of complaint data.</p>
+            <div class="date">Jun 2026 - Aug 2026</div>
+          </div>
+          <div class="xp-card" aria-hidden="true">
+            <div class="org">HMC Biophotonics Lab</div>
+            <h3>Imaging &amp; Biophotonics Research Intern</h3>
+            <p>Built in vivo imaging systems for over 99% less than commercial ones.</p>
+            <div class="date">Jan 2025 - Jan 2026</div>
+          </div>
+          <div class="xp-card" aria-hidden="true">
+            <div class="org">Society of Women Engineers</div>
+            <h3>HMC Chapter President</h3>
+            <p>Running our chapter and bringing in engineers from industry to meet our 80+ members.</p>
+            <div class="date">May 2025 - Present</div>
+          </div>
+          <div class="xp-card" aria-hidden="true">
+            <div class="org">Harvey Mudd College</div>
+            <h3>Machine Shop Proctor</h3>
+            <p>Helping students use the lathes, mills, and CNC machines safely.</p>
+            <div class="date">May 2025 - Present</div>
+          </div>
+          <div class="xp-card" aria-hidden="true">
+            <div class="org">Harvey Mudd Makerspace</div>
+            <h3>Head Logistics Steward</h3>
+            <p>Managing 40+ student staff and helping people with welding, 3D printing, and sewing.</p>
+            <div class="date">May 2025 - Present</div>
+          </div>
+          <div class="xp-card" aria-hidden="true">
+            <div class="org">Kumon Learning Center</div>
+            <h3>English &amp; Math Tutor</h3>
+            <p>Tutored 70+ kids in everything from grammar to calculus.</p>
+            <div class="date">Jun 2023 - Aug 2024</div>
+          </div>
         </div>
-      </section>
+      </div>
 
-      <section class="home-section">
-        <h2>Currently</h2>
+      <div class="explore-band" aria-hidden="true"><span>EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • </span></div>
 
-        <ul class="currently-list">
-          <li>Studying engineering and media studies at Harvey Mudd College</li>
-          <li>Interested in biomedical devices, open-source technology, and public impact</li>
-          <li>Learning through research, prototyping, leadership, and a lot of trial and error</li>
-        </ul>
-      </section>
+      <h2 class="section-title reveal">Featured Projects</h2>
+      <div class="post-list">
+      <article class="post reveal" data-cats="engineering">
+        <a href="projects/curvafix.html" class="post-media contain" tabindex="-1" aria-hidden="true">
+          <img src="images/curvafix-rigid.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">2026 - 2027 · Engineering Clinic</div>
+          <h2><a href="projects/curvafix.html">CurvaFix Pubic Symphysis Connector</a><span class="badge-new">NEW</span></h2>
+          <div class="tags"><span class="tag">Medical Device</span><span class="tag">Orthopedics</span><span class="tag">Test Design</span></div>
+          <p>My clinic team is designing a connector that links two CurvaFix implants across the front of the pelvis. We&#x27;re trying both flexible and rigid versions and building a rig to fatigue test them in foam bone.</p>
+          <a href="projects/curvafix.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="engineering">
+        <a href="projects/openivis.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/openivis.jpeg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">2025 - 2026 · Research</div>
+          <h2><a href="projects/openivis.html">OpenIVIS Research</a></h2>
+          <div class="tags"><span class="tag">Biophotonics</span><span class="tag">Raspberry Pi</span><span class="tag">Imaging</span></div>
+          <p>Research in the HMC Biophotonics Lab building a low-cost in vivo imaging system out of a Raspberry Pi and other off-the-shelf parts.</p>
+          <a href="projects/openivis.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="engineering">
+        <a href="projects/hackathon.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/hackathon1.jpg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Jul 2026 · Hackathon</div>
+          <h2><a href="projects/hackathon.html">Medtronic Hackathon: 2nd Place, Cardiovascular</a></h2>
+          <div class="tags"><span class="tag">Digital Health</span><span class="tag">Team Flow State</span></div>
+          <p>We took 2nd with Arteria, an idea for helping heart patients actually understand the data in Medtronic&#x27;s MyCareLink app.</p>
+          <a href="projects/hackathon.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      </div>
+      <div class="see-all reveal"><a href="projects.html" class="btn secondary">All Projects →</a></div>
+
+      <h2 class="section-title reveal">Currently</h2>
+      <ul class="currently-list reveal">
+        <li>Working on a pelvic implant connector with CurvaFix for my clinic project</li>
+        <li>Running Mudd’s Society of Women Engineers chapter</li>
+        <li>Proctoring in the machine shop and helping out in the Makerspace</li>
+        <li>Making a lot of mistakes and learning from most of them</li>
+      </ul>
 
     </div>
   </main>
 
   <footer>
     <div class="footer-buttons">
-      <a href="https://www.linkedin.com/in/megantran2028" target="_blank" class="footer-btn" aria-label="LinkedIn">LinkedIn</a>
-      <a href="https://github.com/megantran28" target="_blank" class="footer-btn" aria-label="GitHub">GitHub</a>
-      <a href="https://open.spotify.com/user/31qxw7gitkesyri5ts725fdthmby?si=cc602ccfe85849f5" target="_blank" class="footer-btn" aria-label="Spotify">Spotify</a>
+      <a href="https://www.linkedin.com/in/megantran2028" target="_blank" rel="noopener" class="footer-btn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4.98 3.5c0 1.38-1.11 2.5-2.48 2.5S0 4.88 0 3.5 1.11 1 2.5 1 4.98 2.12 4.98 3.5zM.5 24V7h4.96v17H.5zm7.5-17h4.75v2.4h.07c.66-1.2 2.29-2.46 4.73-2.46C22.46 7 24 9.19 24 13.16V24h-4.97v-9.7c0-2.31-.82-3.890-2.88-3.89-1.57 0-2.51 1.05-2.92 2.07-.15.36-.19.86-.19 1.37V24H8V7z"/></svg> LinkedIn</a>
+      <a href="https://github.com/megantran28" target="_blank" rel="noopener" class="footer-btn" aria-label="GitHub"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.263.82-.582v-2.1c-3.338.726-4.033-1.415-4.033-1.415-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.082-.729.082-.729 1.205.084 1.84 1.238 1.84 1.238 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.933 0-1.31.47-2.38 1.237-3.22-.124-.302-.536-1.52.118-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 3-.404c1.020.005 2.050.138 3 .404 2.290-1.552 3.295-1.230 3.295-1.230.656 1.656.244 2.874.12 3.176.77.84 1.235 1.910 1.235 3.220 0 4.610-2.807 5.630-5.480 5.920.43.37.823 1.102.823 2.222v3.293c0 .322.216.698.825.58C20.565 21.796 24 17.298 24 12c0-6.627-5.373-12-12-12z"/></svg> GitHub</a>
+      <a href="https://open.spotify.com/user/31qxw7gitkesyri5ts725fdthmby?si=cc602ccfe85849f5" target="_blank" rel="noopener" class="footer-btn" aria-label="Spotify"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 0C5.373 0 0 5.372 0 12c0 6.626 5.373 12 12 12 6.626 0 12-5.374 12-12 0-6.628-5.374-12-12-12zm5.508 17.508c-.198.33-.618.434-.947.236-2.597-1.584-5.87-1.938-9.74-1.055-.383.09-.766-.147-.86-.533-.09-.386.147-.768.534-.86 4.28-1.02 7.954-.61 10.89 1.248.328.197.43.618.23.964zm1.348-3.104c-.248.406-.777.538-1.18.29-2.982-1.82-7.54-2.355-11.06-1.28-.457.14-.945-.113-1.085-.573-.14-.457.113-.945.573-1.084 4.056-1.245 9.063-.64 12.52 1.44.404.25.536.776.29 1.207zm.127-3.287c-3.45-2.07-9.152-2.26-12.49-1.22-.55.166-1.135-.13-1.3-.678-.168-.548.13-1.134.678-1.3 3.885-1.19 10.26-.965 14.177 1.408.5.3.66.95.36 1.446-.297.495-.95.66-1.425.344z"/></svg> Spotify</a>
     </div>
+    <p class="copyright">© 2026 Megan Tran</p>
   </footer>
 </body>
 </html>
