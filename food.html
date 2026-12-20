@@ -2,138 +2,251 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Recipes – Megan Tran</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food | Megan Tran</title>
+  <meta name="description" content="Megan Tran is a mechanical engineering student at Harvey Mudd College who works on medical devices and likes building things.">
+  <link rel="icon" href="images/pixel-mask.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="topbar">
-    <div class="logo"><a href="/">megan.dev</a></div>
-    <nav class="topnav">
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="food.html">Recipes</a>
-        <a href="trinkets.html">Collectibles</a>
-        <a href="notes.html">Notes</a>
-      </nav>
+    <div class="logo"><a href="index.html">megan tran</a></div>
+    <nav class="topnav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="projects.html">Engineering</a>
+      <a href="personal.html">Projects</a>
+      <a href="food.html">Food</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+    <div class="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <main class="layout">
-    <div class="content">
-    <h1>Recipes</h1>
-    <p>Simple recipes I've learned, adapted, or made up along the way.</p>
+    <div class="content wide">
+      <header class="page-header reveal">
+        <p class="eyebrow">Kitchen</p>
+        <h1>Food</h1>
+        <p>This is the kitchen side of the apron. These are things I've cooked that turned out good enough that I stopped to take a picture before eating them. There's a lot more on my <a href="https://www.instagram.com/megansmunchables/" target="_blank" rel="noopener">food Instagram</a>, and the stuff I make in the shop is over on the <a href="personal.html">Projects</a> page.</p>
+      </header>
 
-    <!-- Search Bar -->
-    <input type="text" id="searchInput" placeholder="Search recipes..." onkeyup="filterRecipes()" />
-
-    <!-- Recipe List -->
-    <div id="recipeList">
-        <article class="recipe-entry">
-            <h2><a href="#">Spicy Miso Carbonara Udon</a></h2>
-            <p>Inspired by Ini Ristorante's Spicy Miso Carbonara.</p>
-        </article>
-
-        <article class="recipe-entry">
-            <h2><a href="#">Everything Bagels</a></h2>
-            <p>Great with scallion cream cheese!</p>
-        </article>
-
-        <article class="recipe-entry">
-            <h2><a href="#">Birria Tacos</a></h2>
-            <p>I like to think this is up to par with the food trucks.
-            </p>
-          </article>
-        
-          <article class="recipe-entry">
-            <h2><a href="#">Matcha Cookies</a></h2>
-            <p>My favorite dessert when I'm craving matcha but can't drink it because it's too late.</p>
-          </article>
-
-          <article class="recipe-entry">
-            <h2><a href="#">Matcha Lattes</a></h2>
-            <p>Experimenting with different combonations of matcha and fun flavors!</p>
-        </article>
-
-          <article class="recipe-entry">
-            <h2><a href="#">Poke Bowls</a></h2>
-            <p>My brother's favorite meal I make.</p>
-          </article>
-
-          <article class="recipe-entry">
-            <h2><a href="#">Tonkatsu Sandos</a></h2>
-            <p>Not exactly traditional katsu, as it is baked, but makes for a yummy meal.</p>
-          </article>
-
-          <article class="recipe-entry">
-            <h2><a href="#">Mochi Cookies</a></h2>
-            <p>The perfect chewy cookie.</p>
-        </article>
-
-        <article class="recipe-entry">
-            <h2><a href="#">Korean Salt Bread</a></h2>
-            <p>"We have salt bread at home."</p>
-        </article>
-
-          <article class="recipe-entry">
-            <h2><a href="#">3 Cheese Mac and Cheese</a></h2>
-            <p>Good for large parties, perfect to impress your friends for Friendsgiving :)</p>
-          </article>
-
-          <article class="recipe-entry">
-            <h2><a href="#">Snickerdoodles</a></h2>
-            <p>Inspired by the Will & cousins family dinner</p>
-          </article>
-
-
-      <article class="recipe-entry">
-        <h2><a href="#">Garlic Butter Udon Noodles</a></h2>
-        <p>Chewy udon noodles tossed in a savory garlic butter sauce with scallions and optional protein.</p>
-      </article>
-
-      <article class="recipe-entry">
-        <h2><a href="#">Vietnamese Egg Rolls (Chả Giò)</a></h2>
-        <p>Crispy and golden with a pork, shrimp, and mushroom filling my mom's specialty at family gatherings.</p>
-      </article>
-
-      <article class="recipe-entry">
-        <h2><a href="#">Cream Cheese and Crab Rangoons</a></h2>
-        <p>Crunchy, cooked in the airfryer, and fulfills the cravings.</p>
-      </article>
-
+      <!--
+        HOW TO ADD A DISH: put the photo in images/food/ and copy one of the figures below.
+        Photos show at their own shape, so nothing gets cropped.
+      -->
+      <div class="food-grid reveal">
+        <figure class="food-item">
+          <img src="images/food/pizza-veggie.jpg" alt="Pizza with spinach, mushrooms and zucchini" loading="lazy">
+          <figcaption>Veggie pizza</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/sashimi-spread.jpg" alt="Salmon and tuna sashimi with berries and soy sauce" loading="lazy">
+          <figcaption>Sashimi spread</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/matcha-pair.jpg" alt="Two iced matcha lattes" loading="lazy">
+          <figcaption>Iced matcha lattes</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/pizza-pepperoni.jpg" alt="Two pepperoni and spinach pizzas" loading="lazy">
+          <figcaption>Pepperoni pizzas</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/poke-bowl.jpg" alt="Salmon poke bowl with avocado and edamame" loading="lazy">
+          <figcaption>Salmon poke bowl</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/sandwiches.jpg" alt="Sandwiches on the counter" loading="lazy">
+          <figcaption>Sandwich night</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/salmon-rice.jpg" alt="Salmon over rice with avocado and seaweed" loading="lazy">
+          <figcaption>Salmon, rice and avocado</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/pizza-loaded.jpg" alt="Pizza with pepperoni, peppers and spinach" loading="lazy">
+          <figcaption>Loaded pizza</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/matcha-walk.jpg" alt="Iced matcha held up outside" loading="lazy">
+          <figcaption>Matcha to go</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/breakfast-burrito.jpg" alt="Banh mi cut in half" loading="lazy">
+          <figcaption>Banh mi</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/pizza-mushroom.jpg" alt="Pizza with mushrooms, pepperoni and spinach" loading="lazy">
+          <figcaption>Mushroom pizza</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/matcha-latte.jpg" alt="Matcha latte in a glass" loading="lazy">
+          <figcaption>Matcha latte</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/udon-carbonara.jpg" alt="Spicy miso carbonara udon" loading="lazy">
+          <figcaption>Spicy miso carbonara udon</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/sushi-night.jpg" alt="Sushi night" loading="lazy">
+          <figcaption>Sushi night</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/birria-tacos.jpg" alt="Birria tacos" loading="lazy">
+          <figcaption>Birria tacos</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/mango-sticky-rice.jpg" alt="Mango sticky rice" loading="lazy">
+          <figcaption>Mango sticky rice</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/everything-bagels.jpg" alt="Everything bagels" loading="lazy">
+          <figcaption>Everything bagels</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/charcuterie.jpg" alt="Charcuterie board" loading="lazy">
+          <figcaption>Charcuterie board</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/pork-katsu-sando.jpg" alt="Pork katsu sando" loading="lazy">
+          <figcaption>Pork katsu sando</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/beef-katsu-sando.jpg" alt="Beef katsu sando" loading="lazy">
+          <figcaption>Beef katsu sando</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/nigiri.jpg" alt="Nigiri and rolls" loading="lazy">
+          <figcaption>Nigiri and rolls</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/egg-rolls.jpg" alt="Egg rolls" loading="lazy">
+          <figcaption>Egg rolls</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/noodle-soup.jpg" alt="Noodle soup" loading="lazy">
+          <figcaption>Noodle soup</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/pupusas.jpg" alt="Pupusas" loading="lazy">
+          <figcaption>Pupusas</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/matcha-cookies.jpg" alt="Matcha cookies" loading="lazy">
+          <figcaption>Matcha cookies</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/spicy-penne.jpg" alt="Spicy penne" loading="lazy">
+          <figcaption>Spicy penne</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/tomato-fusilli.jpg" alt="Creamy tomato fusilli" loading="lazy">
+          <figcaption>Creamy tomato fusilli</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/heart-pizza.jpg" alt="Heart-shaped pizza" loading="lazy">
+          <figcaption>Heart-shaped pizza</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/tomato-toasts.jpg" alt="Tomato toasts" loading="lazy">
+          <figcaption>Tomato toasts</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/breakfast-plate.jpg" alt="Breakfast plate" loading="lazy">
+          <figcaption>Breakfast plate</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/tuna-poke.jpg" alt="Tuna poke" loading="lazy">
+          <figcaption>Tuna poke</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/poke-bar.jpg" alt="Build-your-own poke" loading="lazy">
+          <figcaption>Build-your-own poke</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/spicy-salmon-bowl.jpg" alt="Spicy salmon bowl" loading="lazy">
+          <figcaption>Spicy salmon bowl</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/taco-night.jpg" alt="Taco night" loading="lazy">
+          <figcaption>Taco night</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/burger-night.jpg" alt="Burger night" loading="lazy">
+          <figcaption>Burger night</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/loaded-fries.jpg" alt="Loaded fries" loading="lazy">
+          <figcaption>Loaded fries</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/wrap.jpg" alt="Wrap" loading="lazy">
+          <figcaption>Wrap</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/sushi-rolls.jpg" alt="Sushi rolls" loading="lazy">
+          <figcaption>Sushi rolls</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/veggie-rolls.jpg" alt="Veggie rolls" loading="lazy">
+          <figcaption>Veggie rolls</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/bread-rolls.jpg" alt="Salt bread rolls" loading="lazy">
+          <figcaption>Salt bread rolls</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/stuffed-rolls.jpg" alt="Stuffed bread rolls" loading="lazy">
+          <figcaption>Stuffed bread rolls</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/buns-oven.jpg" alt="Buns in the oven" loading="lazy">
+          <figcaption>Buns in the oven</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/pastries.jpg" alt="Pastries fresh out of the oven" loading="lazy">
+          <figcaption>Pastries fresh out of the oven</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/leaf-parcels.jpg" alt="Banana leaf parcels" loading="lazy">
+          <figcaption>Banana leaf parcels</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/salmon-broccoli.jpg" alt="Salmon and broccoli" loading="lazy">
+          <figcaption>Salmon and broccoli</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/guacamole.jpg" alt="Guacamole" loading="lazy">
+          <figcaption>Guacamole</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/stew.jpg" alt="A big pot of stew" loading="lazy">
+          <figcaption>A big pot of stew</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/corn-bowl.jpg" alt="Rice bowl with corn" loading="lazy">
+          <figcaption>Rice bowl with corn</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/beef-sweet-potato-bowl.jpg" alt="Beef and sweet potato bowl" loading="lazy">
+          <figcaption>Beef and sweet potato bowl</figcaption>
+        </figure>
+        <figure class="food-item">
+          <img src="images/food/eggplant-bowl.jpg" alt="Eggplant rice bowl" loading="lazy">
+          <figcaption>Eggplant rice bowl</figcaption>
+        </figure>
+      </div>
     </div>
   </main>
 
-  <script>
-    function filterRecipes() {
-      const input = document.getElementById("searchInput").value.toLowerCase();
-      const recipes = document.getElementsByClassName("recipe-entry");
-
-      for (let i = 0; i < recipes.length; i++) {
-        const text = recipes[i].innerText.toLowerCase();
-        recipes[i].style.display = text.includes(input) ? "" : "none";
-      }
-    }
-  </script>
-
-    <footer>
-        <div class="footer-buttons">
-          <a href="https://www.linkedin.com/in/megantran2028" target="_blank" class="footer-btn" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" class="icon"><path d="M4.98 3.5c0 1.38-1.11 2.5-2.48 2.5S0 4.88 0 3.5 1.11 1 2.5 1 4.98 2.12 4.98 3.5zM.5 24V7h4.96v17H.5zm7.5-17h4.75v2.4h.07c.66-1.2 2.29-2.46 4.73-2.46C22.46 7 24 9.19 24 13.16V24h-4.97v-9.7c0-2.31-.82-3.89-2.88-3.89-1.57 0-2.51 1.05-2.92 2.07-.15.36-.19.86-.19 1.37V24H8V7z"/></svg>
-            LinkedIn
-          </a>
-      
-          <a href="https://github.com/megantran28" target="_blank" class="footer-btn" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" class="icon"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.263.82-.582v-2.1c-3.338.726-4.033-1.415-4.033-1.415-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.082-.729.082-.729 1.205.084 1.84 1.238 1.84 1.238 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.933 0-1.31.47-2.38 1.237-3.22-.124-.302-.536-1.52.118-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 3-.404c1.02.005 2.05.138 3 .404 2.29-1.552 3.295-1.23 3.295-1.23.656 1.656.244 2.874.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.63-5.48 5.92.43.37.823 1.102.823 2.222v3.293c0 .322.216.698.825.58C20.565 21.796 24 17.298 24 12c0-6.627-5.373-12-12-12z"/></svg>
-            GitHub
-          </a>
-      
-          <a href="https://open.spotify.com/user/31qxw7gitkesyri5ts725fdthmby?si=cc602ccfe85849f5" target="_blank" class="footer-btn" aria-label="Spotify">
-            <svg viewBox="0 0 24 24" class="icon"><path d="M12 0C5.373 0 0 5.372 0 12c0 6.626 5.373 12 12 12 6.626 0 12-5.374 12-12 0-6.628-5.374-12-12-12zm5.508 17.508c-.198.33-.618.434-.947.236-2.597-1.584-5.87-1.938-9.74-1.055-.383.09-.766-.147-.86-.533-.09-.386.147-.768.534-.86 4.28-1.02 7.954-.61 10.89 1.248.328.197.43.618.23.964zm1.348-3.104c-.248.406-.777.538-1.18.29-2.982-1.82-7.54-2.355-11.06-1.28-.457.14-.945-.113-1.085-.573-.14-.457.113-.945.573-1.084 4.056-1.245 9.063-.64 12.52 1.44.404.25.536.776.29 1.207zm.127-3.287c-3.45-2.07-9.152-2.26-12.49-1.22-.55.166-1.135-.13-1.3-.678-.168-.548.13-1.134.678-1.3 3.885-1.19 10.26-.965 14.177 1.408.5.3.66.95.36 1.446-.297.495-.95.66-1.425.344z"/></svg>
-            Spotify
-          </a>
-      
-        </div>
-      </footer>
-
-  
+  <footer>
+    <div class="footer-buttons">
+      <a href="https://www.linkedin.com/in/megantran2028" target="_blank" rel="noopener" class="footer-btn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4.98 3.5c0 1.38-1.11 2.5-2.48 2.5S0 4.88 0 3.5 1.11 1 2.5 1 4.98 2.12 4.98 3.5zM.5 24V7h4.96v17H.5zm7.5-17h4.75v2.4h.07c.66-1.2 2.29-2.46 4.73-2.46C22.46 7 24 9.19 24 13.16V24h-4.97v-9.7c0-2.31-.82-3.890-2.88-3.89-1.57 0-2.51 1.05-2.92 2.07-.15.36-.19.86-.19 1.37V24H8V7z"/></svg> LinkedIn</a>
+      <a href="https://github.com/megantran28" target="_blank" rel="noopener" class="footer-btn" aria-label="GitHub"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.263.82-.582v-2.1c-3.338.726-4.033-1.415-4.033-1.415-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.082-.729.082-.729 1.205.084 1.84 1.238 1.84 1.238 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.933 0-1.31.47-2.38 1.237-3.22-.124-.302-.536-1.52.118-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 3-.404c1.020.005 2.050.138 3 .404 2.290-1.552 3.295-1.230 3.295-1.230.656 1.656.244 2.874.12 3.176.77.84 1.235 1.910 1.235 3.220 0 4.610-2.807 5.630-5.480 5.920.43.37.823 1.102.823 2.222v3.293c0 .322.216.698.825.58C20.565 21.796 24 17.298 24 12c0-6.627-5.373-12-12-12z"/></svg> GitHub</a>
+      <a href="https://open.spotify.com/user/31qxw7gitkesyri5ts725fdthmby?si=cc602ccfe85849f5" target="_blank" rel="noopener" class="footer-btn" aria-label="Spotify"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 0C5.373 0 0 5.372 0 12c0 6.626 5.373 12 12 12 6.626 0 12-5.374 12-12 0-6.628-5.374-12-12-12zm5.508 17.508c-.198.33-.618.434-.947.236-2.597-1.584-5.87-1.938-9.74-1.055-.383.09-.766-.147-.86-.533-.09-.386.147-.768.534-.86 4.28-1.02 7.954-.61 10.89 1.248.328.197.43.618.23.964zm1.348-3.104c-.248.406-.777.538-1.18.29-2.982-1.82-7.54-2.355-11.06-1.28-.457.14-.945-.113-1.085-.573-.14-.457.113-.945.573-1.084 4.056-1.245 9.063-.64 12.52 1.44.404.25.536.776.29 1.207zm.127-3.287c-3.45-2.07-9.152-2.26-12.49-1.22-.55.166-1.135-.13-1.3-.678-.168-.548.13-1.134.678-1.3 3.885-1.19 10.26-.965 14.177 1.408.5.3.66.95.36 1.446-.297.495-.95.66-1.425.344z"/></svg> Spotify</a>
+    </div>
+    <p class="copyright">© 2026 Megan Tran</p>
+  </footer>
 </body>
 </html>

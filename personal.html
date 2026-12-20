@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Projects | Megan Tran</title>
+  <meta name="description" content="Megan Tran is a mechanical engineering student at Harvey Mudd College who works on medical devices and likes building things.">
+  <link rel="icon" href="images/pixel-mask.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo"><a href="index.html">megan tran</a></div>
+    <nav class="topnav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="projects.html">Engineering</a>
+      <a href="personal.html">Projects</a>
+      <a href="food.html">Food</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main class="layout">
+    <div class="content wide">
+      <header class="page-header split-header reveal">
+        <div>
+          <p class="eyebrow">Off the clock</p>
+          <h1>Personal projects</h1>
+          <p>Whether I'm in the machine shop or the kitchen, I'm usually wearing an apron. This page is the shop side, all the stuff I make when it isn't for a class, from cutting boards and a skateboard to embroidery and art. The cooking has <a href="food.html">its own page</a>.</p>
+        </div>
+        <figure class="apron-photo">
+          <span class="mask-wrap"><img src="images/apron-machine-shop.jpg" alt="Megan in an apron in the machine shop, sitting on a trike" loading="eager"><img class="spidey-mask" src="images/pixel-mask.svg" alt="" aria-hidden="true"></span>
+          <figcaption>Apron on, in the machine shop</figcaption>
+        </figure>
+      </header>
+
+      <h2 class="section-title reveal" id="made">Things I've Made</h2>
+
+      <div class="filter-bar reveal" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="making">Woodshop &amp; Making</button>
+        <button class="filter-btn" data-filter="art">Art &amp; Design</button>
+      </div>
+
+      <div class="post-list">
+      <article class="post reveal" data-cats="art">
+        <a href="projects/avatar-map.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/avatar-map-piece.jpg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Art</div>
+          <h2><a href="projects/avatar-map.html">Avatar Map from Reused Materials</a></h2>
+          <div class="tags"><span class="tag">Art</span><span class="tag">Reused Materials</span></div>
+          <p>For my art and ecofeminism class, I recreated the map from Avatar: The Last Airbender out of materials I could reuse, like old wire, scrap wood, and plastic.</p>
+          <a href="projects/avatar-map.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/catan.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/catan.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Personal</div>
+          <h2><a href="projects/catan.html">Custom Catan Board Game</a></h2>
+          <div class="tags"><span class="tag">Laser Cutting</span><span class="tag">3D Printing</span><span class="tag">Illustrator</span></div>
+          <p>I love Catan, so I made my own set, with tiles and a box I cut on the laser cutter and pieces I 3D printed after a lot of hours in Illustrator.</p>
+          <a href="projects/catan.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/cutting-board.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/cuttingboardfinished.jpeg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/cutting-board.html">Walnut Cutting Board</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span></div>
+          <p>A walnut cutting board I made for my own kitchen, and I use it pretty much every day.</p>
+          <a href="projects/cutting-board.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/cutting-board-knife.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/cuttingboard0.jpg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/cutting-board-knife.html">Cutting Board with Knife Holder</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span><span class="tag">Gift</span></div>
+          <p>I made this board for my mom for Mother's Day, with a slot built in so her knife is always right there.</p>
+          <a href="projects/cutting-board-knife.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/wooden-utensils.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/wooden-utensils.jpg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/wooden-utensils.html">Wooden Utensils</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span><span class="tag">Gift</span></div>
+          <p>A set of wooden spatulas and a spreader I made in the woodshop, a few of which got tied up with a ribbon and given away as gifts.</p>
+          <a href="projects/wooden-utensils.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/spotify-sign.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/spotify%20sign.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/spotify-sign.html">Wooden Spotify Sign</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span><span class="tag">Personalized</span></div>
+          <p>A wooden sign with a Spotify code you can actually scan, which took more than five machines in the woodshop to get right.</p>
+          <a href="projects/spotify-sign.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/skateboard.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/skateboard.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/skateboard.html">Skateboard</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span><span class="tag">Design</span></div>
+          <p>I designed and shaped this deck myself because I wanted to make something I could actually ride outside the shop.</p>
+          <a href="projects/skateboard.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="making">
+        <a href="projects/pen.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/pen.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Woodshop</div>
+          <h2><a href="projects/pen.html">Pen</a></h2>
+          <div class="tags"><span class="tag">Lathe</span><span class="tag">Woodworking</span></div>
+          <p>The first thing I ever made in a woodshop, turned on the lathe, and the project that got me into all of this.</p>
+          <a href="projects/pen.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="art">
+        <a href="projects/mudd-merch.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/muddmerch.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Design</div>
+          <h2><a href="projects/mudd-merch.html">Mudd Merch</a></h2>
+          <div class="tags"><span class="tag">Graphic Design</span></div>
+          <p>Merch I designed in Illustrator for Mudd students, hopefully stuff people actually want to wear around campus.</p>
+          <a href="projects/mudd-merch.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="art making">
+        <a href="projects/cornhole.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/cornhole.jpg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Machine Shop</div>
+          <h2><a href="projects/cornhole.html">Tic-Tac-Toe Cornhole Board</a></h2>
+          <div class="tags"><span class="tag">Woodworking</span><span class="tag">Painting</span></div>
+          <p>The Machine Shop Proctors wanted a bonding project, so we built a cornhole board with nine holes and turned it into tic-tac-toe.</p>
+          <a href="projects/cornhole.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="art">
+        <a href="projects/tote-bag.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/tote.png" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Embroidery</div>
+          <h2><a href="projects/tote-bag.html">Tote Bag</a></h2>
+          <div class="tags"><span class="tag">Embroidery</span></div>
+          <p>My everyday tote bag, which I've slowly covered in designs I embroidered by hand.</p>
+          <a href="projects/tote-bag.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="post reveal" data-cats="art">
+        <a href="projects/spotify-magnets.html" class="post-media" tabindex="-1" aria-hidden="true">
+          <img src="images/magnets.jpeg" alt="" loading="lazy">
+        </a>
+        <div class="post-body">
+          <div class="post-meta">Design</div>
+          <h2><a href="projects/spotify-magnets.html">Spotify Magnets</a></h2>
+          <div class="tags"><span class="tag">Graphic Design</span></div>
+          <p>Fridge magnets with album art and a scannable Spotify code for songs I love.</p>
+          <a href="projects/spotify-magnets.html" class="view-more">View project <span class="arrow">→</span></a>
+        </div>
+      </article>
+      </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-buttons">
+      <a href="https://www.linkedin.com/in/megantran2028" target="_blank" rel="noopener" class="footer-btn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4.98 3.5c0 1.38-1.11 2.5-2.48 2.5S0 4.88 0 3.5 1.11 1 2.5 1 4.98 2.12 4.98 3.5zM.5 24V7h4.96v17H.5zm7.5-17h4.75v2.4h.07c.66-1.2 2.29-2.46 4.73-2.46C22.46 7 24 9.19 24 13.16V24h-4.97v-9.7c0-2.31-.82-3.890-2.88-3.89-1.57 0-2.51 1.05-2.92 2.07-.15.36-.19.86-.19 1.37V24H8V7z"/></svg> LinkedIn</a>
+      <a href="https://github.com/megantran28" target="_blank" rel="noopener" class="footer-btn" aria-label="GitHub"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.263.82-.582v-2.1c-3.338.726-4.033-1.415-4.033-1.415-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.082-.729.082-.729 1.205.084 1.84 1.238 1.84 1.238 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.933 0-1.31.47-2.38 1.237-3.22-.124-.302-.536-1.52.118-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 0 1 3-.404c1.020.005 2.050.138 3 .404 2.290-1.552 3.295-1.230 3.295-1.230.656 1.656.244 2.874.12 3.176.77.84 1.235 1.910 1.235 3.220 0 4.610-2.807 5.630-5.480 5.920.43.37.823 1.102.823 2.222v3.293c0 .322.216.698.825.58C20.565 21.796 24 17.298 24 12c0-6.627-5.373-12-12-12z"/></svg> GitHub</a>
+      <a href="https://open.spotify.com/user/31qxw7gitkesyri5ts725fdthmby?si=cc602ccfe85849f5" target="_blank" rel="noopener" class="footer-btn" aria-label="Spotify"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 0C5.373 0 0 5.372 0 12c0 6.626 5.373 12 12 12 6.626 0 12-5.374 12-12 0-6.628-5.374-12-12-12zm5.508 17.508c-.198.33-.618.434-.947.236-2.597-1.584-5.87-1.938-9.74-1.055-.383.09-.766-.147-.86-.533-.09-.386.147-.768.534-.86 4.28-1.02 7.954-.61 10.89 1.248.328.197.43.618.23.964zm1.348-3.104c-.248.406-.777.538-1.18.29-2.982-1.82-7.54-2.355-11.06-1.28-.457.14-.945-.113-1.085-.573-.14-.457.113-.945.573-1.084 4.056-1.245 9.063-.64 12.52 1.44.404.25.536.776.29 1.207zm.127-3.287c-3.45-2.07-9.152-2.26-12.49-1.22-.55.166-1.135-.13-1.3-.678-.168-.548.13-1.134.678-1.3 3.885-1.19 10.26-.965 14.177 1.408.5.3.66.95.36 1.446-.297.495-.95.66-1.425.344z"/></svg> Spotify</a>
+    </div>
+    <p class="copyright">© 2026 Megan Tran</p>
+  </footer>
+</body>
+</html>

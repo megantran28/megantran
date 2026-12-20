@@ -5,16 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Autonomous Underwater Vehicle | Megan Tran</title>
   <meta name="description" content="Megan Tran is a mechanical engineering student at Harvey Mudd College who works on medical devices and likes building things.">
+  <link rel="icon" href="../images/pixel-mask.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../style.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="../script.js" defer></script>
 </head>
 <body>
   <header class="topbar">
-    <div class="logo"><a href="../index.html">megan.dev</a></div>
+    <div class="logo"><a href="../index.html">megan tran</a></div>
     <nav class="topnav" aria-label="Main">
       <a href="../about.html">About</a>
-      <a href="../projects.html">Projects</a>
+      <a href="../projects.html">Engineering</a>
+      <a href="../personal.html">Projects</a>
+      <a href="../food.html">Food</a>
       <a href="../resume.html">Resume</a>
     </nav>
     <div class="scroll-progress" aria-hidden="true"></div>
@@ -24,7 +27,7 @@
     <div class="content wide">
 
       <header class="project-hero reveal">
-        <a href="../projects.html" class="back-link">← All projects</a>
+        <a href="../projects.html" class="back-link">← All engineering</a>
         <p class="eyebrow">Coursework · E80 Experimental Engineering</p>
         <h1>Autonomous Underwater Vehicle for Depth-Resolved Water Quality Sensing</h1>
         <p class="lede">We built a cheap underwater robot that dives on its own and logs how the water changes as it goes deeper off Dana Point.</p>
@@ -35,7 +38,6 @@
         <div><dt>Course</dt><dd>E80, Harvey Mudd</dd></div>
         <div><dt>Where</dt><dd>Dana Point, CA</dd></div>
         <div><dt>Sensors</dt><dd>Pressure, temperature, pH, light</dd></div>
-        <div><dt>Skills</dt><dd>Calibration, controls, testing</dd></div>
       </dl>
 
       <div class="gallery reveal">
@@ -62,15 +64,15 @@
       <div class="prose">
         <section class="reveal">
           <h2>Goal</h2>
-          <p>For my E80 engineering design project, my team designed and built an autonomous underwater vehicle to measure how water quality changes with depth near Dana Point. Because many environmental measurements are taken only at the surface, our goal was to create a low-cost system that could collect depth-resolved data in real-world ocean conditions. The vehicle used a pressure sensor to calculate depth, a thermistor to measure temperature, a pH sensor to monitor acidity, and solar panels to estimate light intensity underwater.</p>
+          <p>For E80, my team built a robot that dives on its own and measures how the water changes the deeper it goes off Dana Point. A lot of ocean data only gets taken at the surface, so we wanted something cheap that could tell us what's happening further down. It had a pressure sensor to figure out depth, a thermistor for temperature, a pH sensor for acidity, and small solar panels to tell how much light was reaching it.</p>
         </section>
         <section class="reveal">
           <h2>Design challenge</h2>
-          <p>The main design challenge was achieving stable vertical motion while keeping the electronics waterproof, protected, and properly oriented for sensing. We designed the system around controlled vertical movement so that sensor data could be analyzed as a function of depth rather than only time. This allowed us to compare expected trends, ground-truth measurements, and deployment data to better understand how environmental conditions vary below the surface.</p>
+          <p>The hard part was getting it to go straight up and down without tipping, while keeping all the electronics dry and pointed the right way. Moving cleanly up and down mattered because we wanted to plot everything against depth, not just time. That let us compare what we expected to see, what reference measurements said, and what the robot actually logged in the water.</p>
         </section>
         <section class="reveal">
           <h2>What I learned</h2>
-          <p>Through this project, I gained experience with sensor calibration, waterproofing, embedded data logging, control design, experimental validation, and engineering communication. The project also connected my interests in engineering, public health, and environmental monitoring by showing how low-cost sensing systems can make water quality data more accessible.</p>
+          <p>I learned a lot about calibrating sensors, waterproofing (mostly by finding out where water gets in), logging data on a microcontroller, and tuning a controller. It also tied together a few things I care about. Cheap sensors like these could make water quality data a lot easier for people to get, and that matters for public health.</p>
         </section>
       </div>
 
